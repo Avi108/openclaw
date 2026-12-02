@@ -1,7 +1,7 @@
 {
   "AI4Finance-Foundation/FinRobot": {
-    "checked_at": "2026-12-01T01:48:21.334862+00:00",
-    "head": "fd81630cb6deda0b1fac5f6bd36a43ec1d685960",
+    "checked_at": "2026-12-02T01:48:15.881210+00:00",
+    "head": "1aec8de5b6d2831a93288e1e61a7533a30de7ce0",
     "skills": {
       "3-statement-model": "28077562d7a81b5a",
       "ai-readiness": "39017ad7a4bc297f",
@@ -95,8 +95,8 @@
     }
   },
   "ZhuLinsen/daily_stock_analysis": {
-    "checked_at": "2026-12-01T01:48:21.334862+00:00",
-    "head": "ff704a7e28b85d27172b851527d3f75f681d1ef8",
+    "checked_at": "2026-12-02T01:48:15.881210+00:00",
+    "head": "2ae6d7abfdaa64f18b06acf7d8f7a5aee1ab1aa5",
     "skills": {
       "analyze-issue": "bee4172915f1b9c5",
       "analyze-issue#2": "bee4172915f1b9c5",
@@ -203,8 +203,8 @@
     }
   },
   "quant-sentiment-ai/claude-equity-research": {
-    "checked_at": "2026-11-30T01:48:25.436889+00:00",
-    "head": "4df7025ca20a0c1f8380bcd4279af9f69eff44fc",
+    "checked_at": "2026-12-02T01:48:15.881210+00:00",
+    "head": "90373bd795c6444f05e8e889b2783c0be9ccc7f4",
     "skills": {}
   },
   "spikeHongg/china-stock-research-skills": {
@@ -221,8 +221,8 @@
     }
   },
   "tradermonty/claude-trading-skills": {
-    "checked_at": "2026-12-01T01:48:21.334862+00:00",
-    "head": "7dbb808417af25a379027cb43231418effe8f4cd",
+    "checked_at": "2026-12-02T01:48:15.881210+00:00",
+    "head": "59c40f057eb2f65f71ff793ba307612e80db10a8",
     "skills": {
       "backtest-expert": "f2c9ce6501b574cd",
       "breadth-chart-analyst": "5c1f2cd0f2b03f17",
@@ -316,7 +316,7 @@
       "us-stock-analysis#3": "19678412efc9b050",
       "us-undervalued-growth-screener": "d598dce80cb7b617",
       "value-dividend-screener": "8fa928c8d1a399fb",
-      "vcp-screener": "6dec3617aff4a53c",
+      "vcp-screener": "ec77f9f133651ee8",
       "weekly-performance-digest": "55f8208f26c4ba4a"
     }
   },
