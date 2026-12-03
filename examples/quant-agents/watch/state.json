@@ -1,7 +1,7 @@
 {
   "AI4Finance-Foundation/FinRobot": {
-    "checked_at": "2026-12-02T01:48:15.881210+00:00",
-    "head": "1aec8de5b6d2831a93288e1e61a7533a30de7ce0",
+    "checked_at": "2026-12-03T01:48:36.164441+00:00",
+    "head": "6950e9a712ec76f382b7bc34c017077a742b6fad",
     "skills": {
       "3-statement-model": "28077562d7a81b5a",
       "ai-readiness": "39017ad7a4bc297f",
@@ -95,8 +95,8 @@
     }
   },
   "ZhuLinsen/daily_stock_analysis": {
-    "checked_at": "2026-12-02T01:48:15.881210+00:00",
-    "head": "2ae6d7abfdaa64f18b06acf7d8f7a5aee1ab1aa5",
+    "checked_at": "2026-12-03T01:48:36.164441+00:00",
+    "head": "603c6efd8cca3cac45d2a52d2522779000ec1b10",
     "skills": {
       "analyze-issue": "bee4172915f1b9c5",
       "analyze-issue#2": "bee4172915f1b9c5",
@@ -221,8 +221,8 @@
     }
   },
   "tradermonty/claude-trading-skills": {
-    "checked_at": "2026-12-02T01:48:15.881210+00:00",
-    "head": "59c40f057eb2f65f71ff793ba307612e80db10a8",
+    "checked_at": "2026-12-03T01:48:36.164441+00:00",
+    "head": "9d83e780186940c9e2fff093c8eb5aa9a76ad2c2",
     "skills": {
       "backtest-expert": "f2c9ce6501b574cd",
       "breadth-chart-analyst": "5c1f2cd0f2b03f17",
@@ -254,7 +254,7 @@
       "edge-strategy-reviewer": "b893b68ca0838048",
       "exposure-coach": "14846408539b5800",
       "finviz-screener": "eabdb4fdfa7f1f2d",
-      "ftd-detector": "d36147e926489ba9",
+      "ftd-detector": "7d57ea7f55fecb1a",
       "futures-position-sizer": "4ffecedcbe629b63",
       "fxmacrodata-calendar": "edd6c15a538e1a0d",
       "ibd-distribution-day-monitor": "6a48ba816c4d69a0",
