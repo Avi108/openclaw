@@ -203,8 +203,8 @@
     }
   },
   "quant-sentiment-ai/claude-equity-research": {
-    "checked_at": "2026-12-02T01:48:15.881210+00:00",
-    "head": "90373bd795c6444f05e8e889b2783c0be9ccc7f4",
+    "checked_at": "2026-12-04T01:47:58.334739+00:00",
+    "head": "724a12a78fe2cfdd7cc1d780482825a498f66cb1",
     "skills": {}
   },
   "spikeHongg/china-stock-research-skills": {
@@ -221,8 +221,8 @@
     }
   },
   "tradermonty/claude-trading-skills": {
-    "checked_at": "2026-12-03T01:48:36.164441+00:00",
-    "head": "9d83e780186940c9e2fff093c8eb5aa9a76ad2c2",
+    "checked_at": "2026-12-04T01:47:58.334739+00:00",
+    "head": "92e595610827f1108c102ee3db6869631f6f43a1",
     "skills": {
       "backtest-expert": "f2c9ce6501b574cd",
       "breadth-chart-analyst": "5c1f2cd0f2b03f17",
