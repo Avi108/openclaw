@@ -1,6 +1,6 @@
 # Gap analysis: our skill vs the leading public skills
 
-Last reviewed: 2026-11-25 (TradingAgents restructured into 16 skills; see watch/digest-2026-11-25.md). Method: inventoried 15 public repos (global, India, China, emerging markets), cloned
+Last reviewed: 2026-12-05 (claude-trading-skills added exit-manager; see watch/digest-2026-12-05.md). Method: inventoried 15 public repos (global, India, China, emerging markets), cloned
 them read-only, and compared **skill names and their written descriptions** with what this project does. This is a
 feature comparison, not a code audit: no repo's text or code was copied, licenses must be checked before any reuse,
 and repo contents are treated as untrusted data. Star counts and "popularity" are deliberately not used as evidence of
@@ -38,6 +38,7 @@ liuhao1024/open-skills.
 | Bull/base/bear case per stock with drivers, implied value and what would show it unfolding | TradingAgents `scenario-analysis` | **Revisit, small effort.** Our `scenarios.py` is portfolio stress, `thesis.py` holds one bear case; a per-stock three-case template would fit `thesis.py` |
 | Devil's-advocate and pre-mortem challenge of a view; difference from consensus | TradingAgents `thesis-review` | **Partly covered** by `thesis.py` (bear case and invalidation required); a pre-mortem prompt is a small add |
 | Company snapshot, full analysis, earnings preview/review, filing review (10-K/10-Q), macro outlook (US), market brief, technical analysis, performance comparison, portfolio review, risk assessment, sector review, DCF | TradingAgents (other new skills) | **Skip or already covered.** US filings and US macro are out of scope; DCF, comparison (`picks`), portfolio and risk work, and sector breadth exist here in some form |
+| Exit rules for open positions: stop loss, take profit, trailing stop, timeout, regime exit, drawdown exit, cooldown after a stop; sell/hold per position with rationale, no orders | claude-trading-skills `exit-manager` (MIT, added 2026-12-05) | **Adopt (re-implement), small effort.** We size from a stop and halt on drawdown, but nothing evaluates open paper positions against exit rules; fits `paper-review`/`PaperLedger` and `discipline.py`. Not implemented |
 | Earnings-quality forensics beyond Beneish and Altman (Sloan accruals, cash-vs-earnings divergence, SBC-adjusted FCF) | InvestSkill `forensic-accounting` | **Partly covered** by `fundamentals.py`. Adding the Sloan accruals ratio and a cash-conversion check is small effort. Not implemented |
 | Debt maturity wall, interest coverage trend, refinancing cost | InvestSkill `credit-check` | **Revisit, medium effort.** Needs debt schedules from filings we do not load; banks and NBFCs need different measures |
 | Process-vs-outcome review and bias tags on closed trades | InvestSkill `trade-postmortem` | **Partly covered** by `paper-review`. Process/outcome matrix is a small add once real trades exist; low value on synthetic data |
