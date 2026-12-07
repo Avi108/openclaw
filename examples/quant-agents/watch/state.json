@@ -1,7 +1,7 @@
 {
   "AI4Finance-Foundation/FinRobot": {
-    "checked_at": "2026-12-03T01:48:36.164441+00:00",
-    "head": "6950e9a712ec76f382b7bc34c017077a742b6fad",
+    "checked_at": "2026-12-07T01:48:08.464116+00:00",
+    "head": "27c21a27fc38b3c15adf912a76e3188310c812ae",
     "skills": {
       "3-statement-model": "28077562d7a81b5a",
       "ai-readiness": "39017ad7a4bc297f",
@@ -95,8 +95,8 @@
     }
   },
   "ZhuLinsen/daily_stock_analysis": {
-    "checked_at": "2026-12-06T01:47:55.466461+00:00",
-    "head": "3adedc49e24143fb22b4640e92890d830e987a75",
+    "checked_at": "2026-12-07T01:48:08.464116+00:00",
+    "head": "c70a4a528dd73d828e909f8ce8f188526f3a976d",
     "skills": {
       "analyze-issue": "bee4172915f1b9c5",
       "analyze-issue#2": "bee4172915f1b9c5",
@@ -203,8 +203,8 @@
     }
   },
   "quant-sentiment-ai/claude-equity-research": {
-    "checked_at": "2026-12-05T01:48:11.271269+00:00",
-    "head": "b5843ccb70bbbf4d5c17136e919c6dc30a10bd19",
+    "checked_at": "2026-12-07T01:48:08.464116+00:00",
+    "head": "dab1eccf6c5e4178b36d9842264e849237beb059",
     "skills": {}
   },
   "spikeHongg/china-stock-research-skills": {
@@ -221,8 +221,8 @@
     }
   },
   "tradermonty/claude-trading-skills": {
-    "checked_at": "2026-12-05T01:48:11.271269+00:00",
-    "head": "2e3fff62a865cf3610f1aa045a4b4f13bdcf3c33",
+    "checked_at": "2026-12-07T01:48:08.464116+00:00",
+    "head": "4f936fa958bbb1ee30c94dca1e70c9f40744db8b",
     "skills": {
       "backtest-expert": "f2c9ce6501b574cd",
       "backtest-expert#2": "f2c9ce6501b574cd",
@@ -238,8 +238,8 @@
       "contrarian-setup-gate#2": "d20fa9d851d5c8d7",
       "cot-contrarian-detector": "32e666f68edef7ac",
       "cot-contrarian-detector#2": "32e666f68edef7ac",
-      "crypto-regime-analyzer": "db83204d88d1798e",
-      "crypto-regime-analyzer#2": "db83204d88d1798e",
+      "crypto-regime-analyzer": "eb6ad7351e46884c",
+      "crypto-regime-analyzer#2": "eb6ad7351e46884c",
       "data-quality-checker": "df1916be857c8495",
       "data-quality-checker#2": "df1916be857c8495",
       "dividend-growth-pullback-screener": "e605975b510a76f5",
@@ -281,14 +281,14 @@
       "exposure-coach#2": "14846408539b5800",
       "finviz-screener": "eabdb4fdfa7f1f2d",
       "finviz-screener#2": "eabdb4fdfa7f1f2d",
-      "ftd-detector": "cd1a212e09712dba",
-      "ftd-detector#2": "cd1a212e09712dba",
+      "ftd-detector": "4193656a216be427",
+      "ftd-detector#2": "4193656a216be427",
       "futures-position-sizer": "4ffecedcbe629b63",
       "futures-position-sizer#2": "4ffecedcbe629b63",
       "fxmacrodata-calendar": "edd6c15a538e1a0d",
       "fxmacrodata-calendar#2": "edd6c15a538e1a0d",
-      "ibd-distribution-day-monitor": "6a48ba816c4d69a0",
-      "ibd-distribution-day-monitor#2": "6a48ba816c4d69a0",
+      "ibd-distribution-day-monitor": "39630621fefb238b",
+      "ibd-distribution-day-monitor#2": "39630621fefb238b",
       "institutional-flow-tracker": "b3bd81cb3e713cec",
       "institutional-flow-tracker#2": "b3bd81cb3e713cec",
       "kanchi-dividend-review-monitor": "20da33d7dc9c8013",
@@ -311,8 +311,8 @@
       "market-news-analyst#2": "a66b8073a7489189",
       "market-news-analyst#3": "a86d8f24c3c46099",
       "market-news-analyst#4": "a86d8f24c3c46099",
-      "market-top-detector": "29b6dc36a5aa1849",
-      "market-top-detector#2": "29b6dc36a5aa1849",
+      "market-top-detector": "ec374c1fc9d62f79",
+      "market-top-detector#2": "ec374c1fc9d62f79",
       "mt5-robot-tester": "8048035bb2993727",
       "mt5-robot-tester#2": "8048035bb2993727",
       "news-reaction-failure-analyzer": "d1e46a00ba556225",
@@ -369,14 +369,14 @@
       "technical-analyst#4": "1dd9a5d44d72abca",
       "theme-detector": "b83938dc37bb4b5b",
       "theme-detector#2": "b83938dc37bb4b5b",
-      "trade-hypothesis-ideator": "c779bb26e6553227",
-      "trade-hypothesis-ideator#2": "c779bb26e6553227",
+      "trade-hypothesis-ideator": "3ee8da8be19ed9bb",
+      "trade-hypothesis-ideator#2": "3ee8da8be19ed9bb",
       "trade-performance-coach": "f4f3bfd12d4aa28f",
       "trade-performance-coach#2": "f4f3bfd12d4aa28f",
       "trader-memory-core": "8f58b4572e8485e3",
       "trader-memory-core#2": "8f58b4572e8485e3",
-      "trading-skills-navigator": "cdd31988e0d28a25",
-      "trading-skills-navigator#2": "cdd31988e0d28a25",
+      "trading-skills-navigator": "77b182434e9b16c7",
+      "trading-skills-navigator#2": "77b182434e9b16c7",
       "uptrend-analyzer": "b04bc3b8218b0213",
       "uptrend-analyzer#2": "b04bc3b8218b0213",
       "us-market-bubble-detector": "920d37cf2afab5c9",
@@ -391,8 +391,12 @@
       "us-undervalued-growth-screener#2": "2ed4605413e5071a",
       "value-dividend-screener": "8fa928c8d1a399fb",
       "value-dividend-screener#2": "8fa928c8d1a399fb",
+      "vcp-intraday-entry": "b63eed4212248c62",
+      "vcp-intraday-entry#2": "b63eed4212248c62",
       "vcp-screener": "ec77f9f133651ee8",
       "vcp-screener#2": "ec77f9f133651ee8",
+      "volatility-target-sizer": "9f85f350a0a180e7",
+      "volatility-target-sizer#2": "9f85f350a0a180e7",
       "weekly-performance-digest": "55f8208f26c4ba4a",
       "weekly-performance-digest#2": "55f8208f26c4ba4a"
     }
