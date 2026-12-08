@@ -95,8 +95,8 @@
     }
   },
   "ZhuLinsen/daily_stock_analysis": {
-    "checked_at": "2026-12-07T01:48:08.464116+00:00",
-    "head": "c70a4a528dd73d828e909f8ce8f188526f3a976d",
+    "checked_at": "2026-12-08T01:47:48.308526+00:00",
+    "head": "b3635f46a526b5524a0c8dbe1b3cd9e4de8c7f05",
     "skills": {
       "analyze-issue": "bee4172915f1b9c5",
       "analyze-issue#2": "bee4172915f1b9c5",
@@ -221,8 +221,8 @@
     }
   },
   "tradermonty/claude-trading-skills": {
-    "checked_at": "2026-12-07T01:48:08.464116+00:00",
-    "head": "4f936fa958bbb1ee30c94dca1e70c9f40744db8b",
+    "checked_at": "2026-12-08T01:47:48.308526+00:00",
+    "head": "e6249e867f461dd4b6b2917b81651630fcd23963",
     "skills": {
       "backtest-expert": "f2c9ce6501b574cd",
       "backtest-expert#2": "f2c9ce6501b574cd",
@@ -244,6 +244,8 @@
       "data-quality-checker#2": "df1916be857c8495",
       "dividend-growth-pullback-screener": "e605975b510a76f5",
       "dividend-growth-pullback-screener#2": "e605975b510a76f5",
+      "dividend-growth-ranker": "d31fea1ed9c831d2",
+      "dividend-growth-ranker#2": "d31fea1ed9c831d2",
       "downtrend-duration-analyzer": "b3cb9e578a0e5ce6",
       "downtrend-duration-analyzer#2": "b3cb9e578a0e5ce6",
       "drawdown-circuit-breaker": "4a2a9302a0837ee8",
@@ -285,8 +287,8 @@
       "ftd-detector#2": "4193656a216be427",
       "futures-position-sizer": "4ffecedcbe629b63",
       "futures-position-sizer#2": "4ffecedcbe629b63",
-      "fxmacrodata-calendar": "edd6c15a538e1a0d",
-      "fxmacrodata-calendar#2": "edd6c15a538e1a0d",
+      "fxmacrodata-calendar": "b14c06e4941455ea",
+      "fxmacrodata-calendar#2": "b14c06e4941455ea",
       "ibd-distribution-day-monitor": "39630621fefb238b",
       "ibd-distribution-day-monitor#2": "39630621fefb238b",
       "institutional-flow-tracker": "b3bd81cb3e713cec",
@@ -373,10 +375,10 @@
       "trade-hypothesis-ideator#2": "3ee8da8be19ed9bb",
       "trade-performance-coach": "f4f3bfd12d4aa28f",
       "trade-performance-coach#2": "f4f3bfd12d4aa28f",
-      "trader-memory-core": "8f58b4572e8485e3",
-      "trader-memory-core#2": "8f58b4572e8485e3",
-      "trading-skills-navigator": "77b182434e9b16c7",
-      "trading-skills-navigator#2": "77b182434e9b16c7",
+      "trader-memory-core": "0744a3bd7ea2eadc",
+      "trader-memory-core#2": "0744a3bd7ea2eadc",
+      "trading-skills-navigator": "c433233cfced3edf",
+      "trading-skills-navigator#2": "c433233cfced3edf",
       "uptrend-analyzer": "b04bc3b8218b0213",
       "uptrend-analyzer#2": "b04bc3b8218b0213",
       "us-market-bubble-detector": "920d37cf2afab5c9",
