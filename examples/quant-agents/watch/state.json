@@ -1,7 +1,7 @@
 {
   "AI4Finance-Foundation/FinRobot": {
-    "checked_at": "2026-12-07T01:48:08.464116+00:00",
-    "head": "27c21a27fc38b3c15adf912a76e3188310c812ae",
+    "checked_at": "2026-12-09T01:47:49.354444+00:00",
+    "head": "bfb851af2d50aec9f7828ce23655b25b523fe5fe",
     "skills": {
       "3-statement-model": "28077562d7a81b5a",
       "ai-readiness": "39017ad7a4bc297f",
@@ -95,8 +95,8 @@
     }
   },
   "ZhuLinsen/daily_stock_analysis": {
-    "checked_at": "2026-12-08T01:47:48.308526+00:00",
-    "head": "b3635f46a526b5524a0c8dbe1b3cd9e4de8c7f05",
+    "checked_at": "2026-12-09T01:47:49.354444+00:00",
+    "head": "c170cf1fdf4e187b01f6a11aa92bde2d778de99f",
     "skills": {
       "analyze-issue": "bee4172915f1b9c5",
       "analyze-issue#2": "bee4172915f1b9c5",
@@ -221,8 +221,8 @@
     }
   },
   "tradermonty/claude-trading-skills": {
-    "checked_at": "2026-12-08T01:47:48.308526+00:00",
-    "head": "e6249e867f461dd4b6b2917b81651630fcd23963",
+    "checked_at": "2026-12-09T01:47:49.354444+00:00",
+    "head": "7c8f30697af26eccfefcd168b9fc8599cfd40eb6",
     "skills": {
       "backtest-expert": "f2c9ce6501b574cd",
       "backtest-expert#2": "f2c9ce6501b574cd",
@@ -232,8 +232,8 @@
       "breadth-chart-analyst#4": "d29eede3440ece07",
       "breakout-trade-planner": "cc819f88031bbb3b",
       "breakout-trade-planner#2": "cc819f88031bbb3b",
-      "canslim-screener": "4bf5132fa62303ee",
-      "canslim-screener#2": "4bf5132fa62303ee",
+      "canslim-screener": "80f798887308a082",
+      "canslim-screener#2": "80f798887308a082",
       "contrarian-setup-gate": "d20fa9d851d5c8d7",
       "contrarian-setup-gate#2": "d20fa9d851d5c8d7",
       "cot-contrarian-detector": "32e666f68edef7ac",
@@ -283,8 +283,8 @@
       "exposure-coach#2": "14846408539b5800",
       "finviz-screener": "eabdb4fdfa7f1f2d",
       "finviz-screener#2": "eabdb4fdfa7f1f2d",
-      "ftd-detector": "4193656a216be427",
-      "ftd-detector#2": "4193656a216be427",
+      "ftd-detector": "023e21ea37f91bdd",
+      "ftd-detector#2": "023e21ea37f91bdd",
       "futures-position-sizer": "4ffecedcbe629b63",
       "futures-position-sizer#2": "4ffecedcbe629b63",
       "fxmacrodata-calendar": "b14c06e4941455ea",
@@ -404,8 +404,8 @@
     }
   },
   "virattt/ai-hedge-fund": {
-    "checked_at": "2026-11-10T01:48:41.666846+00:00",
-    "head": "5c553b5222044f6a5527bd377b4104c50ee0ad28",
+    "checked_at": "2026-12-09T01:47:49.354444+00:00",
+    "head": "4b9a91e472baa05fe7c6fed0804fee8370b2fdb0",
     "skills": {
       "base": "f27ae60b6bd9a095",
       "buffett": "abc23286dd2fdbbb",
