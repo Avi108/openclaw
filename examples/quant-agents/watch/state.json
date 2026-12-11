@@ -221,8 +221,8 @@
     }
   },
   "tradermonty/claude-trading-skills": {
-    "checked_at": "2026-12-10T01:47:43.788710+00:00",
-    "head": "b3d4b4a9e021e16c183904df3de4367925f99e47",
+    "checked_at": "2026-12-11T01:51:47.604992+00:00",
+    "head": "232755f8bfd81c342522623d1bd2bb48a295811c",
     "skills": {
       "backtest-expert": "f2c9ce6501b574cd",
       "backtest-expert#2": "f2c9ce6501b574cd",
@@ -232,8 +232,8 @@
       "breadth-chart-analyst#4": "d29eede3440ece07",
       "breakout-trade-planner": "cc819f88031bbb3b",
       "breakout-trade-planner#2": "cc819f88031bbb3b",
-      "canslim-screener": "80f798887308a082",
-      "canslim-screener#2": "80f798887308a082",
+      "canslim-screener": "a375fab77ca74d99",
+      "canslim-screener#2": "a375fab77ca74d99",
       "contrarian-setup-gate": "d20fa9d851d5c8d7",
       "contrarian-setup-gate#2": "d20fa9d851d5c8d7",
       "cot-contrarian-detector": "32e666f68edef7ac",
@@ -279,8 +279,8 @@
       "edge-strategy-reviewer#2": "b893b68ca0838048",
       "exit-manager": "72a02313b142b275",
       "exit-manager#2": "72a02313b142b275",
-      "exposure-coach": "14846408539b5800",
-      "exposure-coach#2": "14846408539b5800",
+      "exposure-coach": "4ed84e8432944d94",
+      "exposure-coach#2": "4ed84e8432944d94",
       "finviz-screener": "eabdb4fdfa7f1f2d",
       "finviz-screener#2": "eabdb4fdfa7f1f2d",
       "ftd-detector": "023e21ea37f91bdd",
