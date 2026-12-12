@@ -203,8 +203,8 @@
     }
   },
   "quant-sentiment-ai/claude-equity-research": {
-    "checked_at": "2026-12-07T01:48:08.464116+00:00",
-    "head": "dab1eccf6c5e4178b36d9842264e849237beb059",
+    "checked_at": "2026-12-12T01:52:07.505923+00:00",
+    "head": "93620cbe909b361332a45865b5a062348dc12f73",
     "skills": {}
   },
   "spikeHongg/china-stock-research-skills": {
@@ -221,8 +221,8 @@
     }
   },
   "tradermonty/claude-trading-skills": {
-    "checked_at": "2026-12-11T01:51:47.604992+00:00",
-    "head": "232755f8bfd81c342522623d1bd2bb48a295811c",
+    "checked_at": "2026-12-12T01:52:07.505923+00:00",
+    "head": "1a5bd05a8192789bf0a79712152beed209476963",
     "skills": {
       "backtest-expert": "f2c9ce6501b574cd",
       "backtest-expert#2": "f2c9ce6501b574cd",
@@ -232,8 +232,8 @@
       "breadth-chart-analyst#4": "d29eede3440ece07",
       "breakout-trade-planner": "cc819f88031bbb3b",
       "breakout-trade-planner#2": "cc819f88031bbb3b",
-      "canslim-screener": "a375fab77ca74d99",
-      "canslim-screener#2": "a375fab77ca74d99",
+      "canslim-screener": "d6251bd67c32bbe7",
+      "canslim-screener#2": "d6251bd67c32bbe7",
       "contrarian-setup-gate": "d20fa9d851d5c8d7",
       "contrarian-setup-gate#2": "d20fa9d851d5c8d7",
       "cot-contrarian-detector": "32e666f68edef7ac",
