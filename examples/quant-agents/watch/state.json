@@ -1,7 +1,7 @@
 {
   "AI4Finance-Foundation/FinRobot": {
-    "checked_at": "2026-12-09T01:47:49.354444+00:00",
-    "head": "bfb851af2d50aec9f7828ce23655b25b523fe5fe",
+    "checked_at": "2026-12-13T01:52:04.609075+00:00",
+    "head": "02a18989fc45e7ee8dfed140cb6250a5a685a89a",
     "skills": {
       "3-statement-model": "28077562d7a81b5a",
       "ai-readiness": "39017ad7a4bc297f",
@@ -73,8 +73,8 @@
     }
   },
   "TauricResearch/TradingAgents": {
-    "checked_at": "2026-12-05T01:48:11.271269+00:00",
-    "head": "647ae8b7dde9571767a466cae08fe4290ef58f22",
+    "checked_at": "2026-12-13T01:52:04.609075+00:00",
+    "head": "1441337941cfca71085719daa1997cb3a4335694",
     "skills": {
       "company-snapshot": "078aa19cd09fef9d",
       "dcf-valuation": "844aeff83f0305fb",
@@ -95,8 +95,8 @@
     }
   },
   "ZhuLinsen/daily_stock_analysis": {
-    "checked_at": "2026-12-10T01:47:43.788710+00:00",
-    "head": "3bf82d42e494e0a52aeadf400747746a4e947c97",
+    "checked_at": "2026-12-13T01:52:04.609075+00:00",
+    "head": "89c1c584c3cf06d37a2715cacfe222268346f418",
     "skills": {
       "analyze-issue": "bee4172915f1b9c5",
       "analyze-issue#2": "bee4172915f1b9c5",
@@ -221,8 +221,8 @@
     }
   },
   "tradermonty/claude-trading-skills": {
-    "checked_at": "2026-12-12T01:52:07.505923+00:00",
-    "head": "1a5bd05a8192789bf0a79712152beed209476963",
+    "checked_at": "2026-12-13T01:52:04.609075+00:00",
+    "head": "3164253ff015853163d4e5ebc4f02f4b731b9e9e",
     "skills": {
       "backtest-expert": "f2c9ce6501b574cd",
       "backtest-expert#2": "f2c9ce6501b574cd",
@@ -333,6 +333,10 @@
       "position-sizer#2": "b0eda467eef9c080",
       "pre-trade-discipline-gate": "94ad27f4c1e894eb",
       "pre-trade-discipline-gate#2": "94ad27f4c1e894eb",
+      "quant-method-selector": "dde036326c936f1a",
+      "quant-method-selector#2": "dde036326c936f1a",
+      "relative-strength-ranker": "3a51376e80479f63",
+      "relative-strength-ranker#2": "3a51376e80479f63",
       "residual-edge-analyzer": "13fd8e02dfc7359a",
       "residual-edge-analyzer#2": "13fd8e02dfc7359a",
       "scenario-analyzer": "d5d970761233ad2b",
@@ -377,8 +381,8 @@
       "trade-performance-coach#2": "f4f3bfd12d4aa28f",
       "trader-memory-core": "0744a3bd7ea2eadc",
       "trader-memory-core#2": "0744a3bd7ea2eadc",
-      "trading-skills-navigator": "c433233cfced3edf",
-      "trading-skills-navigator#2": "c433233cfced3edf",
+      "trading-skills-navigator": "53a016af9bfe13f3",
+      "trading-skills-navigator#2": "53a016af9bfe13f3",
       "uptrend-analyzer": "b04bc3b8218b0213",
       "uptrend-analyzer#2": "b04bc3b8218b0213",
       "us-market-bubble-detector": "920d37cf2afab5c9",
