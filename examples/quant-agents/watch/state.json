@@ -73,12 +73,12 @@
     }
   },
   "TauricResearch/TradingAgents": {
-    "checked_at": "2026-12-13T01:52:04.609075+00:00",
-    "head": "1441337941cfca71085719daa1997cb3a4335694",
+    "checked_at": "2026-12-14T01:52:04.942278+00:00",
+    "head": "1d94c9c3a81567987d56b14b093f98fa995b71cd",
     "skills": {
       "company-snapshot": "078aa19cd09fef9d",
       "dcf-valuation": "844aeff83f0305fb",
-      "earnings-preview": "46bd7afa9260f993",
+      "earnings-preview": "3b5855a225e69b18",
       "earnings-review": "37cf753f4461ba63",
       "filing-review": "8908633f703eee22",
       "full-analysis": "a0825a4a9a8f3dba",
@@ -95,8 +95,8 @@
     }
   },
   "ZhuLinsen/daily_stock_analysis": {
-    "checked_at": "2026-12-13T01:52:04.609075+00:00",
-    "head": "89c1c584c3cf06d37a2715cacfe222268346f418",
+    "checked_at": "2026-12-14T01:52:04.942278+00:00",
+    "head": "c3baa0690c4043e7ce240bda608554fa1d10d58c",
     "skills": {
       "analyze-issue": "bee4172915f1b9c5",
       "analyze-issue#2": "bee4172915f1b9c5",
@@ -221,8 +221,8 @@
     }
   },
   "tradermonty/claude-trading-skills": {
-    "checked_at": "2026-12-13T01:52:04.609075+00:00",
-    "head": "3164253ff015853163d4e5ebc4f02f4b731b9e9e",
+    "checked_at": "2026-12-14T01:52:04.942278+00:00",
+    "head": "314ee8b3d4a604d0440cb7c068f694ed18471706",
     "skills": {
       "backtest-expert": "f2c9ce6501b574cd",
       "backtest-expert#2": "f2c9ce6501b574cd",
@@ -230,6 +230,8 @@
       "breadth-chart-analyst#2": "5c1f2cd0f2b03f17",
       "breadth-chart-analyst#3": "d29eede3440ece07",
       "breadth-chart-analyst#4": "d29eede3440ece07",
+      "breakout-breadth-analyzer": "31239e2f9cca5f01",
+      "breakout-breadth-analyzer#2": "31239e2f9cca5f01",
       "breakout-trade-planner": "cc819f88031bbb3b",
       "breakout-trade-planner#2": "cc819f88031bbb3b",
       "canslim-screener": "d6251bd67c32bbe7",
@@ -240,8 +242,8 @@
       "cot-contrarian-detector#2": "32e666f68edef7ac",
       "crypto-regime-analyzer": "eb6ad7351e46884c",
       "crypto-regime-analyzer#2": "eb6ad7351e46884c",
-      "data-quality-checker": "df1916be857c8495",
-      "data-quality-checker#2": "df1916be857c8495",
+      "data-quality-checker": "15bc8294d3f16ce3",
+      "data-quality-checker#2": "15bc8294d3f16ce3",
       "dividend-growth-pullback-screener": "70f5abacae1f1c4c",
       "dividend-growth-pullback-screener#2": "70f5abacae1f1c4c",
       "dividend-growth-ranker": "d31fea1ed9c831d2",
@@ -381,8 +383,8 @@
       "trade-performance-coach#2": "f4f3bfd12d4aa28f",
       "trader-memory-core": "0744a3bd7ea2eadc",
       "trader-memory-core#2": "0744a3bd7ea2eadc",
-      "trading-skills-navigator": "53a016af9bfe13f3",
-      "trading-skills-navigator#2": "53a016af9bfe13f3",
+      "trading-skills-navigator": "0c0700cd18b20fa7",
+      "trading-skills-navigator#2": "0c0700cd18b20fa7",
       "uptrend-analyzer": "b04bc3b8218b0213",
       "uptrend-analyzer#2": "b04bc3b8218b0213",
       "us-market-bubble-detector": "920d37cf2afab5c9",
