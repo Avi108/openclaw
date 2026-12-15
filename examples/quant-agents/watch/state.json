@@ -203,8 +203,8 @@
     }
   },
   "quant-sentiment-ai/claude-equity-research": {
-    "checked_at": "2026-12-12T01:52:07.505923+00:00",
-    "head": "93620cbe909b361332a45865b5a062348dc12f73",
+    "checked_at": "2026-12-15T01:51:57.328758+00:00",
+    "head": "f2ecbb6bb35cf665b154e65c377f22b67c0e1449",
     "skills": {}
   },
   "spikeHongg/china-stock-research-skills": {
@@ -221,8 +221,8 @@
     }
   },
   "tradermonty/claude-trading-skills": {
-    "checked_at": "2026-12-14T01:52:04.942278+00:00",
-    "head": "314ee8b3d4a604d0440cb7c068f694ed18471706",
+    "checked_at": "2026-12-15T01:51:57.328758+00:00",
+    "head": "5b2719afd957e07cec43941cb6770e51480a5198",
     "skills": {
       "backtest-expert": "f2c9ce6501b574cd",
       "backtest-expert#2": "f2c9ce6501b574cd",
@@ -240,6 +240,8 @@
       "contrarian-setup-gate#2": "d20fa9d851d5c8d7",
       "cot-contrarian-detector": "32e666f68edef7ac",
       "cot-contrarian-detector#2": "32e666f68edef7ac",
+      "cross-sectional-edge-miner": "3794f15d94d269fe",
+      "cross-sectional-edge-miner#2": "3794f15d94d269fe",
       "crypto-regime-analyzer": "eb6ad7351e46884c",
       "crypto-regime-analyzer#2": "eb6ad7351e46884c",
       "data-quality-checker": "15bc8294d3f16ce3",
@@ -277,8 +279,10 @@
       "edge-signal-aggregator#2": "355c21267d5d1245",
       "edge-strategy-designer": "f73918b3935d8b83",
       "edge-strategy-designer#2": "f73918b3935d8b83",
-      "edge-strategy-reviewer": "b893b68ca0838048",
-      "edge-strategy-reviewer#2": "b893b68ca0838048",
+      "edge-strategy-reviewer": "93b5ee99c5e8ef24",
+      "edge-strategy-reviewer#2": "93b5ee99c5e8ef24",
+      "event-edge-miner": "adff8efcde605306",
+      "event-edge-miner#2": "adff8efcde605306",
       "exit-manager": "72a02313b142b275",
       "exit-manager#2": "72a02313b142b275",
       "exposure-coach": "4ed84e8432944d94",
@@ -377,14 +381,14 @@
       "technical-analyst#4": "1dd9a5d44d72abca",
       "theme-detector": "b83938dc37bb4b5b",
       "theme-detector#2": "b83938dc37bb4b5b",
-      "trade-hypothesis-ideator": "3ee8da8be19ed9bb",
-      "trade-hypothesis-ideator#2": "3ee8da8be19ed9bb",
+      "trade-hypothesis-ideator": "16598d2c929b5e8b",
+      "trade-hypothesis-ideator#2": "16598d2c929b5e8b",
       "trade-performance-coach": "f4f3bfd12d4aa28f",
       "trade-performance-coach#2": "f4f3bfd12d4aa28f",
       "trader-memory-core": "0744a3bd7ea2eadc",
       "trader-memory-core#2": "0744a3bd7ea2eadc",
-      "trading-skills-navigator": "0c0700cd18b20fa7",
-      "trading-skills-navigator#2": "0c0700cd18b20fa7",
+      "trading-skills-navigator": "516b7e405d5bf0c1",
+      "trading-skills-navigator#2": "516b7e405d5bf0c1",
       "uptrend-analyzer": "b04bc3b8218b0213",
       "uptrend-analyzer#2": "b04bc3b8218b0213",
       "us-market-bubble-detector": "920d37cf2afab5c9",
