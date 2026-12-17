@@ -95,8 +95,8 @@
     }
   },
   "ZhuLinsen/daily_stock_analysis": {
-    "checked_at": "2026-12-14T01:52:04.942278+00:00",
-    "head": "c3baa0690c4043e7ce240bda608554fa1d10d58c",
+    "checked_at": "2026-12-17T01:52:06.593048+00:00",
+    "head": "22b11ea4cb38df184fceb374ee510eb18da0d208",
     "skills": {
       "analyze-issue": "bee4172915f1b9c5",
       "analyze-issue#2": "bee4172915f1b9c5",
@@ -221,8 +221,8 @@
     }
   },
   "tradermonty/claude-trading-skills": {
-    "checked_at": "2026-12-16T01:52:06.900086+00:00",
-    "head": "7e64ef42464868355fb5a9313ea2ea6a28e01521",
+    "checked_at": "2026-12-17T01:52:06.593048+00:00",
+    "head": "4a999f5d4ed7a9edf241b1dcc1613697793c2a72",
     "skills": {
       "backtest-expert": "f2c9ce6501b574cd",
       "backtest-expert#2": "f2c9ce6501b574cd",
@@ -281,8 +281,8 @@
       "edge-strategy-designer#2": "f73918b3935d8b83",
       "edge-strategy-reviewer": "b14583be48e59bd0",
       "edge-strategy-reviewer#2": "b14583be48e59bd0",
-      "event-edge-miner": "adff8efcde605306",
-      "event-edge-miner#2": "adff8efcde605306",
+      "event-edge-miner": "44d86bf5730e1611",
+      "event-edge-miner#2": "44d86bf5730e1611",
       "exit-manager": "72a02313b142b275",
       "exit-manager#2": "72a02313b142b275",
       "exposure-coach": "4ed84e8432944d94",
@@ -391,8 +391,10 @@
       "trade-performance-coach#2": "f4f3bfd12d4aa28f",
       "trader-memory-core": "0744a3bd7ea2eadc",
       "trader-memory-core#2": "0744a3bd7ea2eadc",
-      "trading-skills-navigator": "331ad7788d625334",
-      "trading-skills-navigator#2": "331ad7788d625334",
+      "trading-skills-navigator": "8ab5647554fa6234",
+      "trading-skills-navigator#2": "8ab5647554fa6234",
+      "trading-strategy-auditor": "a6c1ab2eabb0a496",
+      "trading-strategy-auditor#2": "a6c1ab2eabb0a496",
       "uptrend-analyzer": "b04bc3b8218b0213",
       "uptrend-analyzer#2": "b04bc3b8218b0213",
       "us-market-bubble-detector": "920d37cf2afab5c9",
