@@ -95,18 +95,18 @@
     }
   },
   "ZhuLinsen/daily_stock_analysis": {
-    "checked_at": "2026-12-21T01:52:06.952793+00:00",
-    "head": "793ab637ea63d504260c4c7beae4385996dcc7c3",
+    "checked_at": "2026-12-22T01:52:12.997460+00:00",
+    "head": "374cca796740bf75b098c72f5caf2db373a041c6",
     "skills": {
       "analyze-issue": "bee4172915f1b9c5",
       "analyze-issue#2": "bee4172915f1b9c5",
       "analyze-pr": "a8160e18d7127401",
       "analyze-pr#2": "a8160e18d7127401",
-      "daily_stock_analysis": "b2bb85f663a96c74",
+      "daily_stock_analysis": "f2061ab2cad382f0",
       "fix-issue": "4b010c7da940feea",
       "fix-issue#2": "4b010c7da940feea",
       "grok_bot": "7a205c11da70916e",
-      "stock_analyzer": "b2bb85f663a96c74"
+      "stock_analyzer": "f2061ab2cad382f0"
     }
   },
   "gauss314/skills": {
@@ -203,8 +203,8 @@
     }
   },
   "quant-sentiment-ai/claude-equity-research": {
-    "checked_at": "2026-12-18T01:52:10.301696+00:00",
-    "head": "ec44f876abc5a1d81e341d4d4fd53aa87cb0f05c",
+    "checked_at": "2026-12-22T01:52:12.997460+00:00",
+    "head": "0525134aca842bb437d13aa700a9156c1e75774c",
     "skills": {}
   },
   "spikeHongg/china-stock-research-skills": {
@@ -221,8 +221,8 @@
     }
   },
   "tradermonty/claude-trading-skills": {
-    "checked_at": "2026-12-21T01:52:06.952793+00:00",
-    "head": "6383230a4f77c9de6bff05e4e3715a87a5ab9bc4",
+    "checked_at": "2026-12-22T01:52:12.997460+00:00",
+    "head": "67525e633376c04e91d259853f2f4951879158e8",
     "skills": {
       "backtest-expert": "26fb0ac4bbc28f7f",
       "backtest-expert#2": "26fb0ac4bbc28f7f",
@@ -301,14 +301,14 @@
       "ibd-distribution-day-monitor#2": "d34dd1c72bbdf62d",
       "institutional-flow-tracker": "f0114f9de0327252",
       "institutional-flow-tracker#2": "f0114f9de0327252",
-      "kanchi-dividend-review-monitor": "d061ef7f441b8d74",
-      "kanchi-dividend-review-monitor#2": "d061ef7f441b8d74",
+      "kanchi-dividend-review-monitor": "74f6dedb1c242c9e",
+      "kanchi-dividend-review-monitor#2": "74f6dedb1c242c9e",
       "kanchi-dividend-sop": "0ac40503e2663073",
       "kanchi-dividend-sop#2": "0ac40503e2663073",
       "kanchi-dividend-us-tax-accounting": "4d6005c06b62f1ca",
       "kanchi-dividend-us-tax-accounting#2": "4d6005c06b62f1ca",
-      "macro-regime-detector": "46a19fdf3b718a51",
-      "macro-regime-detector#2": "46a19fdf3b718a51",
+      "macro-regime-detector": "5d82544e82cf2d0a",
+      "macro-regime-detector#2": "5d82544e82cf2d0a",
       "manifoldbt-backtester": "1fe1dc4cdcfdf77a",
       "manifoldbt-backtester#2": "1fe1dc4cdcfdf77a",
       "market-breadth-analyzer": "d03cc9c2e61da49b",
