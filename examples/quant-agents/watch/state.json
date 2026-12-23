@@ -95,8 +95,8 @@
     }
   },
   "ZhuLinsen/daily_stock_analysis": {
-    "checked_at": "2026-12-22T01:52:12.997460+00:00",
-    "head": "374cca796740bf75b098c72f5caf2db373a041c6",
+    "checked_at": "2026-12-23T01:52:06.572550+00:00",
+    "head": "d4d95facba18872163b5a1a9162d0fb04cead98a",
     "skills": {
       "analyze-issue": "bee4172915f1b9c5",
       "analyze-issue#2": "bee4172915f1b9c5",
@@ -221,8 +221,8 @@
     }
   },
   "tradermonty/claude-trading-skills": {
-    "checked_at": "2026-12-22T01:52:12.997460+00:00",
-    "head": "67525e633376c04e91d259853f2f4951879158e8",
+    "checked_at": "2026-12-23T01:52:06.572550+00:00",
+    "head": "5517195956810273e9faa7d1161113f328517b9f",
     "skills": {
       "backtest-expert": "26fb0ac4bbc28f7f",
       "backtest-expert#2": "26fb0ac4bbc28f7f",
@@ -252,8 +252,8 @@
       "dividend-growth-ranker#2": "d31fea1ed9c831d2",
       "downtrend-duration-analyzer": "b1ea2e3fc0ed0d23",
       "downtrend-duration-analyzer#2": "b1ea2e3fc0ed0d23",
-      "drawdown-circuit-breaker": "783a87a8862fea46",
-      "drawdown-circuit-breaker#2": "783a87a8862fea46",
+      "drawdown-circuit-breaker": "681c45fc1fe779e4",
+      "drawdown-circuit-breaker#2": "681c45fc1fe779e4",
       "dual-axis-skill-reviewer": "6e5a375fe35f4903",
       "dual-axis-skill-reviewer#2": "6e5a375fe35f4903",
       "earnings-calendar": "29873fb5a68c7c1f",
@@ -303,8 +303,8 @@
       "institutional-flow-tracker#2": "f0114f9de0327252",
       "kanchi-dividend-review-monitor": "74f6dedb1c242c9e",
       "kanchi-dividend-review-monitor#2": "74f6dedb1c242c9e",
-      "kanchi-dividend-sop": "0ac40503e2663073",
-      "kanchi-dividend-sop#2": "0ac40503e2663073",
+      "kanchi-dividend-sop": "24ed20abcdbcf415",
+      "kanchi-dividend-sop#2": "24ed20abcdbcf415",
       "kanchi-dividend-us-tax-accounting": "4d6005c06b62f1ca",
       "kanchi-dividend-us-tax-accounting#2": "4d6005c06b62f1ca",
       "macro-regime-detector": "5d82544e82cf2d0a",
@@ -368,8 +368,8 @@
       "stanley-druckenmiller-investment#2": "71a5b770a7d9faa6",
       "stanley-druckenmiller-investment#3": "bf029940c5b76903",
       "stanley-druckenmiller-investment#4": "bf029940c5b76903",
-      "stockbee-20pct-study": "d9f5bff6220b8c3a",
-      "stockbee-20pct-study#2": "d9f5bff6220b8c3a",
+      "stockbee-20pct-study": "44c13eb83d69ce23",
+      "stockbee-20pct-study#2": "44c13eb83d69ce23",
       "stockbee-episodic-pivot-analyzer": "70b59bd244d42ed5",
       "stockbee-episodic-pivot-analyzer#2": "70b59bd244d42ed5",
       "stockbee-exhaustion-hammer-screener": "675a6886dea629c8",
