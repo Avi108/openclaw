@@ -1,7 +1,7 @@
 {
   "AI4Finance-Foundation/FinRobot": {
-    "checked_at": "2027-01-01T01:51:50.202421+00:00",
-    "head": "7611a134a2a7da618810d79640fa0d384c0e4b5d",
+    "checked_at": "2027-01-02T01:51:51.816774+00:00",
+    "head": "077ecb9caa7cb324a1e39a3b70d70468b37815c8",
     "skills": {
       "3-statement-model": "28077562d7a81b5a",
       "ai-readiness": "39017ad7a4bc297f",
@@ -95,8 +95,8 @@
     }
   },
   "ZhuLinsen/daily_stock_analysis": {
-    "checked_at": "2026-12-29T01:52:12.957609+00:00",
-    "head": "f697714e94d5c9715a06282d2960ef4da29dd4ae",
+    "checked_at": "2027-01-02T01:51:51.816774+00:00",
+    "head": "14460e7e53dbca3cdc86df8db60395c15b8fb775",
     "skills": {
       "analyze-issue": "bee4172915f1b9c5",
       "analyze-issue#2": "bee4172915f1b9c5",
@@ -201,8 +201,8 @@
     }
   },
   "quant-sentiment-ai/claude-equity-research": {
-    "checked_at": "2027-01-01T01:51:50.202421+00:00",
-    "head": "f865dac92f120028dd97ca8a64277b71e878b6bf",
+    "checked_at": "2027-01-02T01:51:51.816774+00:00",
+    "head": "ff6440f4b63604c4295655915cf1fa23f8abdf02",
     "skills": {}
   },
   "spikeHongg/china-stock-research-skills": {
@@ -219,9 +219,11 @@
     }
   },
   "tradermonty/claude-trading-skills": {
-    "checked_at": "2027-01-01T01:51:50.202421+00:00",
-    "head": "675cc5784e5e87edf45349b592cd8769de055a1f",
+    "checked_at": "2027-01-02T01:51:51.816774+00:00",
+    "head": "e8aa8a0bf44ded425db765576749cd21aa31bf52",
     "skills": {
+      "adaptive-position-sizer": "5a65f68636255dfd",
+      "adaptive-position-sizer#2": "5a65f68636255dfd",
       "ai-judgment-backtester": "bd3ff6ac26d57312",
       "ai-judgment-backtester#2": "bd3ff6ac26d57312",
       "ai-trade-opportunity-ranker": "a91ece1965e249c1",
@@ -289,8 +291,8 @@
       "edge-strategy-reviewer#2": "0bc77663b359e47d",
       "event-edge-miner": "44d86bf5730e1611",
       "event-edge-miner#2": "44d86bf5730e1611",
-      "execution-feasibility-analyzer": "ad78fda6c1456fe8",
-      "execution-feasibility-analyzer#2": "ad78fda6c1456fe8",
+      "execution-feasibility-analyzer": "f76edf3e8b34c18b",
+      "execution-feasibility-analyzer#2": "f76edf3e8b34c18b",
       "exit-manager": "72a02313b142b275",
       "exit-manager#2": "72a02313b142b275",
       "exposure-coach": "059b30531a7ab630",
@@ -316,8 +318,8 @@
       "intraday-market-state-builder": "db2166d8d721c8fb",
       "intraday-market-state-builder#2": "db2166d8d721c8fb",
       "japan-trader-tax-guide": "cd709a304ba2e8b3",
-      "kanchi-dividend-review-monitor": "74f6dedb1c242c9e",
-      "kanchi-dividend-review-monitor#2": "74f6dedb1c242c9e",
+      "kanchi-dividend-review-monitor": "cbd604a06dc3bb74",
+      "kanchi-dividend-review-monitor#2": "cbd604a06dc3bb74",
       "kanchi-dividend-sop": "6afcab13257aa452",
       "kanchi-dividend-sop#2": "6afcab13257aa452",
       "kanchi-dividend-us-tax-accounting": "10252325aba1611f",
@@ -375,14 +377,14 @@
       "residual-edge-analyzer": "13fd8e02dfc7359a",
       "residual-edge-analyzer#2": "13fd8e02dfc7359a",
       "scenario-analyzer": "8580f7367aa46158",
-      "scenario-analyzer#2": "d5d970761233ad2b",
-      "scenario-analyzer#3": "d5d970761233ad2b",
+      "scenario-analyzer#2": "744dbff0108dae7b",
+      "scenario-analyzer#3": "744dbff0108dae7b",
       "sector-analyst": "36901b95fd7776b9",
       "sector-analyst#2": "36901b95fd7776b9",
       "sector-analyst#3": "762961b5ee2bf428",
       "sector-analyst#4": "762961b5ee2bf428",
-      "signal-postmortem": "caff4a18d0db9dd9",
-      "signal-postmortem#2": "caff4a18d0db9dd9",
+      "signal-postmortem": "7e140fddaa08e300",
+      "signal-postmortem#2": "7e140fddaa08e300",
       "skill-designer": "7d562cf8ad73cea4",
       "skill-designer#2": "7d562cf8ad73cea4",
       "skill-idea-miner": "b5a2c61a24076944",
@@ -431,8 +433,8 @@
       "trade-signal-monitor#2": "a96c7ff558d760d3",
       "trader-memory-core": "f70e8c5d079c11a3",
       "trader-memory-core#2": "f70e8c5d079c11a3",
-      "trading-skills-navigator": "6af8f2eb8c12aae4",
-      "trading-skills-navigator#2": "6af8f2eb8c12aae4",
+      "trading-skills-navigator": "7bb7bc26c4a9f8df",
+      "trading-skills-navigator#2": "7bb7bc26c4a9f8df",
       "trading-strategy-auditor": "ded983993b0b0772",
       "trading-strategy-auditor#2": "ded983993b0b0772",
       "uptrend-analyzer": "b04bc3b8218b0213",

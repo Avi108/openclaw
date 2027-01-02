@@ -1,6 +1,6 @@
 # Gap analysis: our skill vs the leading public skills
 
-Last reviewed: 2027-01-01 (claude-trading-skills added 11 skills; see watch/digest-2027-01-01.md). Method: inventoried 15 public repos (global, India, China, emerging markets), cloned
+Last reviewed: 2027-01-02 (claude-trading-skills added adaptive-position-sizer; see watch/digest-2027-01-02.md). Method: inventoried 15 public repos (global, India, China, emerging markets), cloned
 them read-only, and compared **skill names and their written descriptions** with what this project does. This is a
 feature comparison, not a code audit: no repo's text or code was copied, licenses must be checked before any reuse,
 and repo contents are treated as untrusted data. Star counts and "popularity" are deliberately not used as evidence of
@@ -61,6 +61,7 @@ liuhao1024/open-skills.
 | Resume an interrupted study, track trial budgets, freeze one candidate, release a single holdout evaluation | claude-trading-skills `research-sequence-runner` (MIT, added 2027-01-01) | **Revisit, medium effort.** Same idea as our `strategy-research-journal` row: worth it only if we run many strategy trials and risk reusing a holdout |
 | Genetic vs random search over rule families; bounded signal library on daily OHLCV; portfolio-complement screening | claude-trading-skills `genetic-strategy-search`, `strategy-signal-library`, `portfolio-complement-search` (MIT, added 2027-01-01) | **Skip.** Parameter search on our short Indian history invites overfitting; the signals overlap `screen`/`breadth`; portfolio is too small for complement search |
 | Intraday watchlist state, AI-ranked chart review, signal monitoring, AI-judgment backtests | claude-trading-skills `intraday-market-state-builder`, `ai-trade-opportunity-ranker`, `trade-signal-monitor`, `ai-judgment-backtester` (MIT, added 2027-01-01) | **Skip.** Intraday trading is out of scope (research-only, daily horizon, no order placement); ranker can opt in to an external paid service |
+| Walk-forward test of whether sizing trades by predicted net R (simple rule or Ridge) beats fixed risk after costs, with caps, matched risk and a final holdout | claude-trading-skills `adaptive-position-sizer` (MIT, added 2027-01-02) | **Skip.** Needs a long trade history we do not have, and learned sizing on a ~₹3-4 lakh book is overfitting-prone; `risk.py` fixed-risk caps stay. Revisit only after 200+ paper trades |
 | Earnings-quality forensics beyond Beneish and Altman (Sloan accruals, cash-vs-earnings divergence, SBC-adjusted FCF) | InvestSkill `forensic-accounting` | **Partly covered** by `fundamentals.py`. Adding the Sloan accruals ratio and a cash-conversion check is small effort. Not implemented |
 | Debt maturity wall, interest coverage trend, refinancing cost | InvestSkill `credit-check` | **Revisit, medium effort.** Needs debt schedules from filings we do not load; banks and NBFCs need different measures |
 | Process-vs-outcome review and bias tags on closed trades | InvestSkill `trade-postmortem` | **Partly covered** by `paper-review`. Process/outcome matrix is a small add once real trades exist; low value on synthetic data |
